@@ -41,7 +41,7 @@ export default function Navbar() {
               Security
             </Link>
             <a 
-              href="https://github.com/TheaMarieM/person-search-app" 
+              href="https://github.com/cdrcrmss/person-search-app" 
               target="_blank"
               rel="noopener noreferrer"
               className="text-foreground hover:text-primary px-3 py-2 rounded-md text-sm font-medium flex items-center gap-2"

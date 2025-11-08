@@ -98,12 +98,12 @@ function SocialLinks() {
   return (
     <div className="flex flex-wrap gap-4">
       <Button asChild>
-        <Link href="https://github.com/TheaMarieM/person-search-app" target="_blank" rel="noopener noreferrer">
+        <Link href="https://github.com/cdrcrmss/person-search-app" target="_blank" rel="noopener noreferrer">
           <Github className="mr-2 h-4 w-4" /> Project Repository
         </Link>
       </Button>
       <Button asChild variant="outline">
-        <Link href="https://github.com/TheaMarieM" target="_blank" rel="noopener noreferrer">
+        <Link href="https://github.com/cdrcrmss" target="_blank" rel="noopener noreferrer">
           <Github className="mr-2 h-4 w-4" /> My GitHub
         </Link>
       </Button>

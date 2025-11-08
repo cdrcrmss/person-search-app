@@ -17,7 +17,7 @@ export default function GitHubPage() {
               The source code for this app is publicly available on GitHub.
             </p>
             <Button asChild>
-              <Link href="https://github.com/TheaMarieM/person-search-app" target="_blank" rel="noopener noreferrer">
+              <Link href="https://github.com/cdrcrmss/person-search-app" target="_blank" rel="noopener noreferrer">
                 Open Repository
               </Link>
             </Button>
